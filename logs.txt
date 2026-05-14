@@ -1,0 +1,6 @@
+El nombre no puede estar vacío
+El precio debe ser mayor que 0
+La duración debe ser mayor que 0
+El nombre no puede estar vacío
+El precio debe ser mayor que 0
+La duración debe ser mayor que 0
